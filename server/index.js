@@ -11,9 +11,15 @@ app.use(express.json());
 // Routes
 const propertiesRouter = require('./routes/properties');
 const tenantsRouter = require('./routes/tenants');
+const maintenanceRouter = require('./routes/maintenance');
+const inspectionsRouter = require('./routes/inspections');
+const workordersRouter = require('./routes/workorders');
 
 app.use('/api/properties', propertiesRouter);
 app.use('/api/tenants', tenantsRouter);
+app.use('/api/maintenance', maintenanceRouter);
+app.use('/api/inspections', inspectionsRouter);
+app.use('/api/workorders', workordersRouter);
 
 // Health check
 app.get('/', (req, res) => {
