@@ -22,6 +22,7 @@ export default function Tenants() {
 
   useEffect(() => {
     fetchTenants();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [search, statusFilter]);
 
   useEffect(() => {

@@ -18,6 +18,7 @@ export default function Properties() {
   // Fetch properties whenever search changes
   useEffect(() => {
     fetchProperties();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [search]);
 
   async function fetchProperties() {
